@@ -16,3 +16,7 @@ Use only MKII firmware on MKII hardware. Disconnect all watches, movements and t
 ## Safety
 
 Use at your own risk. Verify voltage and polarity before connecting vintage movements. Remove movement batteries and external power before coil testing. Do not assume a display warning physically disconnects the output.
+
+## Firmware update manual
+
+[Read the step-by-step MKII firmware update guide](documentation/Firmware_Update_Guide.md) (manual revision 1.0).
